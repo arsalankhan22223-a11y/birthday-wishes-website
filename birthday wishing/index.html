@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Madina Iqbal</title>
+  <meta name="description" content="A magical birthday surprise for Madina Iqbal from Arsalan Khan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-card glass">
+      <div class="loader-badge">Birthday Countdown</div>
+      <h2>Loading your magical surprise...</h2>
+      <div class="countdown" id="countdown">3</div>
+    </div>
+  </div>
+
+  <canvas id="fireworksCanvas"></canvas>
+  <canvas id="confettiCanvas"></canvas>
+
+  <div class="bg-layer bg-layer-1"></div>
+  <div class="bg-layer bg-layer-2"></div>
+  <div class="petals" aria-hidden="true"></div>
+  <div class="hearts" aria-hidden="true"></div>
+  <div class="sparkles" aria-hidden="true"></div>
+
+  <header class="hero section" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">A Special Gift from Arsalan Khan</p>
+      <h1>Happy Birthday, Madina Iqbal <span>❤️</span></h1>
+      <p class="subtitle">A Special Birthday Surprise from Arsalan Khan</p>
+      <div class="typewriter-wrap">
+        <span id="typewriter"></span>
+      </div>
+      <button class="btn btn-glow" id="openSurpriseBtn">Open Your Surprise</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="welcome section reveal" id="welcome">
+      <div class="gift-shell glass">
+        <div class="gift-box" id="giftBox" role="button" tabindex="0" aria-label="Open birthday gift">
+          <div class="lid"></div>
+          <div class="box"></div>
+          <div class="ribbon ribbon-left"></div>
+          <div class="ribbon ribbon-right"></div>
+          <div class="sparkle sparkle-1"></div>
+          <div class="sparkle sparkle-2"></div>
+        </div>
+        <div class="welcome-copy">
+          <h2>Open the gift to begin the celebration</h2>
+          <p>Inside this digital gift is a lovely message, a sweet birthday cake, and countless wishes for your happiest year yet.</p>
+        </div>
+      </div>
+
+      <div class="cake-wrap glass hidden" id="cakeWrap">
+        <div class="cake">
+          <div class="candle candle-1"><span class="flame"></span></div>
+          <div class="candle candle-2"><span class="flame"></span></div>
+          <div class="candle candle-3"><span class="flame"></span></div>
+          <div class="cake-top"></div>
+          <div class="cake-body"></div>
+          <div class="cake-bottom"></div>
+        </div>
+        <button class="btn btn-cake" id="blowCandlesBtn">Blow the Candles</button>
+        <p class="wish-message hidden" id="wishMessage">Make a Wish, Madina!</p>
+      </div>
+    </section>
+
+    <section class="message section reveal" id="message">
+      <div class="glass card-message">
+        <h2>Dear Madina Iqbal,</h2>
+        <p class="reveal-text">Today is a very special day because it celebrates someone truly wonderful. May Allah bless you with happiness, good health, endless success, and beautiful moments throughout your life. May every dream you have come true, and may your smile always shine brightly.</p>
+        <p class="reveal-text">Happy Birthday! May this year bring countless reasons to smile and unforgettable memories.</p>
+        <p class="signature reveal-text">With Best Wishes,<br />Arsalan Khan ❤️</p>
+      </div>
+    </section>
+
+    <section class="reasons section reveal" id="reasons">
+      <div class="section-heading">
+        <p class="eyebrow">Reasons You're Amazing</p>
+        <h2>Why Madina Shines</h2>
+      </div>
+      <div class="reason-grid">
+        <article class="reason-card glass"><h3>Your Smile 😊</h3><p>Brightens every room and every heart around you.</p></article>
+        <article class="reason-card glass"><h3>Your Kindness 🌸</h3><p>Your warmth and gentleness leave lasting love.</p></article>
+        <article class="reason-card glass"><h3>Your Strength 💪</h3><p>You inspire confidence and courage through every season.</p></article>
+        <article class="reason-card glass"><h3>Your Intelligence ✨</h3><p>Your brilliance adds elegance to every path you choose.</p></article>
+        <article class="reason-card glass"><h3>Your Beautiful Heart ❤️</h3><p>It is the reason your presence feels like a blessing.</p></article>
+      </div>
+    </section>
+
+    <section class="finale section reveal" id="finale">
+      <button class="btn celebrate-btn" id="celebrateBtn">Celebrate!</button>
+      <div class="final-message hidden" id="finalMessage">Happy Birthday, Madina Iqbal!</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with ❤️ by Arsalan Khan</p>
+    <p>May every birthday bring you closer to your dreams.</p>
+  </footer>
+
+  <div class="music-control glass">
+    <button id="musicToggle" aria-label="Pause music">▶ Pause</button>
+    <label for="volumeRange" class="sr-only">Volume</label>
+    <input type="range" id="volumeRange" min="0" max="1" step="0.01" value="0.5" />
+    <button id="muteToggle">Mute</button>
+  </div>
+
+  <audio id="birthdayMusic" loop preload="auto">
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_1d9e90ce8e.mp3?filename=happy-birthday-song-2432.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
